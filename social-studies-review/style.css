@@ -1,0 +1,43 @@
+:root {
+  font: 16px/1.6 system-ui, sans-serif;
+  color: #132641;
+  background: #f5f7fa;
+  --blue: #173460;
+  --muted: #435873;
+  --border: #d7dfea;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.wrap { width: min(100% - 2rem, 1050px); margin-inline: auto; }
+header { background: white; border-bottom: 1px solid var(--border); }
+nav { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+a { color: #194c83; }
+.brand { font-weight: 800; color: var(--blue); text-decoration: none; }
+main { padding-block: 2rem 4rem; }
+.hero { background: var(--blue); color: white; padding: clamp(1.5rem, 6vw, 4rem); border-radius: 22px; }
+h1 { font-size: clamp(1.9rem, 5vw, 3.65rem); line-height: 1.08; margin: .3em 0; }
+h2 { line-height: 1.2; }
+.hero p { color: #e3edf9; }
+.eyebrow { font-weight: 750; font-size: .82rem; letter-spacing: .085em; text-transform: uppercase; }
+.block { margin-top: 2rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: .8rem; }
+.card, .panel, fieldset { border: 1px solid var(--border); border-radius: 14px; background: white; padding: 1rem 1.2rem; }
+.card { text-decoration: none; color: inherit; display: grid; gap: .5rem; align-content: start; }
+.card:hover { border-color: #315f92; }
+.card span, .muted { color: var(--muted); }
+.reading { max-width: 760px; }
+.notes { padding-left: 1.4rem; }
+.notes li + li { margin-top: .85rem; }
+.button { display: inline-block; background: var(--blue); color: white; border: 1px solid var(--blue); border-radius: 9px; padding: .6rem 1rem; text-decoration: none; font: inherit; font-weight: 700; cursor: pointer; }
+.light { background: #ccebe4; color: #153a42; border-color: #ccebe4; }
+.actions { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.25rem; }
+fieldset { min-width: 0; margin: 1rem 0; }
+legend { font-weight: 750; max-width: 100%; }
+label { display: flex; align-items: baseline; gap: .55rem; padding: .55rem; margin: .2rem 0; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }
+label:has(input:checked) { background: #e3f1f7; }
+input { accent-color: var(--blue); }
+.result { margin-top: 1.2rem; background: #def3ed; }
+.correct { color: #14573f; }
+.incorrect { color: #842c2e; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #ab590c; outline-offset: 4px; }
